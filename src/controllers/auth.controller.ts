@@ -138,7 +138,7 @@ export const logout = catchAsync(async (req: Request, res: Response) => {
  *         description: Dữ liệu đầu vào không hợp lệ
  */
 export const register = catchAsync(async (req: Request, res: Response) => {
-  // TODO (Minh): Implement đăng ký
+
   const result = await registerUser(req.body);
   sendSuccess(res, 'Registration successful', result, HttpStatus.CREATED);
 });

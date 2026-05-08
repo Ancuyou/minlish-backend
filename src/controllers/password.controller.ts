@@ -30,12 +30,7 @@ export const forgotPassword = async (
   res: Response,
   next: NextFunction
 ): Promise<void> => {
-  // TODO (Nhàn): Implement forgot password
-  // Gợi ý:
-  // 1. Kiểm tra email có tồn tại trong DB
-  // 2. Tạo OTP: import { createOTP } from '../services/otp.service'
-  // 3. Gửi email OTP: import { sendPasswordResetEmail } from '../services/mail.service'
-  // 4. Trả về thông báo thành công (KHÔNG tiết lộ email có tồn tại hay không)
+
   try {
     sendError(res, 'Not implemented yet', 501);
   } catch (error) {
@@ -75,12 +70,7 @@ export const resetPassword = async (
   res: Response,
   next: NextFunction
 ): Promise<void> => {
-  // TODO (Nhàn): Implement reset password
-  // Gợi ý:
-  // 1. Xác minh OTP: import { verifyOTP } from '../services/otp.service'
-  // 2. Tìm user theo email
-  // 3. Cập nhật password (nhớ hash lại - dùng user.save() để trigger pre-save hook)
-  // 4. Xóa OTP đã dùng
+
   try {
     sendError(res, 'Not implemented yet', 501);
   } catch (error) {

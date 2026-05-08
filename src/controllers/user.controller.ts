@@ -23,11 +23,7 @@ export const getProfile = async (
   res: Response,
   next: NextFunction
 ): Promise<void> => {
-  // TODO (Nhàn): Implement get profile
-  // Gợi ý:
-  // 1. Lấy userId từ req.user._id (đã được verifyToken middleware gắn vào)
-  // 2. import { getUserById } from '../services/user.service'
-  // 3. Gọi getUserById(userId) và trả về kết quả
+
   try {
     sendError(res, 'Not implemented yet', 501);
   } catch (error) {
@@ -63,7 +59,7 @@ export const updateProfile = async (
   res: Response,
   next: NextFunction
 ): Promise<void> => {
-  // TODO (Nhàn): Implement update profile
+
   try {
     sendError(res, 'Not implemented yet', 501);
   } catch (error) {

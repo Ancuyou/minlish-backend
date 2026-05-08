@@ -2,7 +2,6 @@ import { body } from 'express-validator';
 
 /**
  * Rules validate cho Update Profile
- * TODO (Nhàn): Bổ sung rules theo các trường trong User model
  */
 export const updateProfileValidator = [
   body('name')

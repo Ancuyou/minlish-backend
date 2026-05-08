@@ -6,7 +6,6 @@ import { generateOTP, getOTPExpiresAt } from '../utils/otp.util';
 
 /**
  * Tạo và lưu OTP mới vào DB
- * TODO (Nhàn): Kiểm tra lại flow và bổ sung nếu cần
  */
 export const createOTP = async (
   email: string,
@@ -24,12 +23,11 @@ export const createOTP = async (
 
 /**
  * Xác minh OTP
- * TODO (Nhàn): Implement
  */
 export const verifyOTP = async (
   _email: string,
   _otp: string,
   _type: 'verify_email' | 'reset_password'
 ): Promise<boolean> => {
-  throw new Error('verifyOTP not implemented yet — Nhàn implement this!');
+  throw new Error('Not implemented');
 };

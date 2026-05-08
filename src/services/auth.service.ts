@@ -126,15 +126,6 @@ export interface RegisterInput {
   password: string;
 }
 
-/**
- * TODO (Minh): Implement hàm đăng ký
- *
- * Gợi ý các bước:
- * 1. Kiểm tra email đã tồn tại chưa
- * 2. Tạo user mới (password tự động được hash bởi pre-save hook trong model)
- * 3. Gửi email chào mừng (import mailService)
- * 4. Trả về thông tin user (không trả password)
- */
 export const registerUser = async (_input: RegisterInput): Promise<any> => {
-  throw new Error('registerUser not implemented yet — Minh implement this!');
+  throw new Error('Not implemented');
 };

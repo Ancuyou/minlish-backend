@@ -19,6 +19,11 @@ try {
 export const connectDB = async (): Promise<void> => {
   const mongoUri = process.env.MONGO_URI_ATLAS || process.env.MONGO_URI_LOCAL;
 
+  if (!mongoUri) {
+    console.error("✗ Fatal Error: MONGO_URI_ATLAS and MONGO_URI_LOCAL are not defined in .env");
+    process.exit(1);
+  }
+
   const isAtlas = mongoUri.includes("mongodb+srv");
   const connType = isAtlas ? "MongoDB Atlas (Cloud)" : "MongoDB Local";
 

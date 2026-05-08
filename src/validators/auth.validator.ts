@@ -16,7 +16,6 @@ export const loginValidator = [
 
 /**
  * Rules validate cho Register
- * TODO (Minh): Bổ sung thêm rules nếu cần (ví dụ: confirm password)
  */
 export const registerValidator = [
   body('name')
